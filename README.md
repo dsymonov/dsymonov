@@ -45,9 +45,7 @@ The proposed systems combine:
 - mathematical optimization;
 - expert validation and decision traceability.
 
-The final result is not merely an LLM-generated answer, but a verified
-and risk-aware recommendation selected under priorities, constraints,
-and limited resources.
+The system integrates artificial intelligence with mathematical optimization to generate validated, risk-aware recommendations under explicit priorities, operational constraints, uncertainty, and limited resources.
 
 ## Selected Projects
 
